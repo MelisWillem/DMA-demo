@@ -1,0 +1,363 @@
+
+*** Running vivado
+    with args -log design_1_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 12:34:56 MST 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Sat Aug  8 21:54:26 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/zilleplus/AMDXilinx/2025.2/data/ip'.
+Command: synth_design -top design_1_wrapper -part xc7z020clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 332746
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2267.664 ; gain = 483.875 ; free physical = 8708 ; free virtual = 29095
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_wrapper' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'design_1' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:13]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:779]
+INFO: [Synth 8-6157] synthesizing module 'm00_couplers_imp_1R706YB' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1414]
+INFO: [Synth 8-6155] done synthesizing module 'm00_couplers_imp_1R706YB' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1414]
+INFO: [Synth 8-6157] synthesizing module 'm01_couplers_imp_3HM21E' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1625]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_imp_auto_ds_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_axi_mem_intercon_imp_auto_ds_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_imp_auto_ds_0' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_axi_mem_intercon_imp_auto_ds_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'm01_couplers_imp_3HM21E' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1625]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_7HNO1D' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1920]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_imp_auto_pc_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_axi_mem_intercon_imp_auto_pc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_imp_auto_pc_0' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_axi_mem_intercon_imp_auto_pc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_7HNO1D' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1920]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_axi_mem_intercon_imp_xbar_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_imp_xbar_0' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_axi_mem_intercon_imp_xbar_0_stub.v:6]
+WARNING: [Synth 8-689] width (32) of port connection 'm_axi_awaddr' does not match port width (64) of module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1198]
+WARNING: [Synth 8-689] width (2) of port connection 'm_axi_awburst' does not match port width (4) of module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1199]
+WARNING: [Synth 8-689] width (4) of port connection 'm_axi_awcache' does not match port width (8) of module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1200]
+WARNING: [Synth 8-689] width (4) of port connection 'm_axi_awlen' does not match port width (8) of module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1201]
+WARNING: [Synth 8-689] width (2) of port connection 'm_axi_awlock' does not match port width (4) of module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1202]
+WARNING: [Synth 8-689] width (3) of port connection 'm_axi_awprot' does not match port width (6) of module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1203]
+WARNING: [Synth 8-689] width (4) of port connection 'm_axi_awqos' does not match port width (8) of module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1204]
+WARNING: [Synth 8-689] width (3) of port connection 'm_axi_awsize' does not match port width (6) of module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1206]
+WARNING: [Synth 8-689] width (1) of port connection 'm_axi_awvalid' does not match port width (2) of module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1207]
+WARNING: [Synth 8-689] width (1) of port connection 'm_axi_bready' does not match port width (2) of module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1208]
+WARNING: [Synth 8-689] width (64) of port connection 'm_axi_wdata' does not match port width (128) of module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1216]
+WARNING: [Synth 8-689] width (1) of port connection 'm_axi_wlast' does not match port width (2) of module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1217]
+WARNING: [Synth 8-689] width (8) of port connection 'm_axi_wstrb' does not match port width (16) of module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1219]
+WARNING: [Synth 8-689] width (1) of port connection 'm_axi_wvalid' does not match port width (2) of module 'design_1_axi_mem_intercon_imp_xbar_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1220]
+WARNING: [Synth 8-7071] port 's_axi_awready' of module 'design_1_axi_mem_intercon_imp_xbar_0' is unconnected for instance 'xbar' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1185]
+WARNING: [Synth 8-7071] port 's_axi_wready' of module 'design_1_axi_mem_intercon_imp_xbar_0' is unconnected for instance 'xbar' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1185]
+WARNING: [Synth 8-7071] port 's_axi_bresp' of module 'design_1_axi_mem_intercon_imp_xbar_0' is unconnected for instance 'xbar' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1185]
+WARNING: [Synth 8-7071] port 's_axi_bvalid' of module 'design_1_axi_mem_intercon_imp_xbar_0' is unconnected for instance 'xbar' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1185]
+WARNING: [Synth 8-7023] instance 'xbar' of module 'design_1_axi_mem_intercon_imp_xbar_0' has 68 connections declared, but only 64 given [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1185]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_0' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:779]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_1_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1252]
+INFO: [Synth 8-6157] synthesizing module 's00_couplers_imp_1FI55ZU' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1763]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_mem_intercon_1_imp_auto_pc_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_axi_mem_intercon_1_imp_auto_pc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_1_imp_auto_pc_0' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_axi_mem_intercon_1_imp_auto_pc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 's00_couplers_imp_1FI55ZU' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1763]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_mem_intercon_1_0' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:1252]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_smc_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_axi_smc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_smc_0' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_axi_smc_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'M00_AXI_awprot' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:391]
+WARNING: [Synth 8-7071] port 'M00_AXI_wstrb' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:391]
+WARNING: [Synth 8-7071] port 'M00_AXI_arprot' of module 'design_1_axi_smc_0' is unconnected for instance 'axi_smc' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:391]
+WARNING: [Synth 8-7023] instance 'axi_smc' of module 'design_1_axi_smc_0' has 97 connections declared, but only 94 given [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:391]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axis_data_fifo_0_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_axis_data_fifo_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axis_data_fifo_0_0' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_axis_data_fifo_0_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'design_1_axi_dma_0_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_axi_dma_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_axi_dma_0_0' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_axi_dma_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mm2s_prmry_reset_out_n' of module 'design_1_axi_dma_0_0' is unconnected for instance 'dma' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:499]
+WARNING: [Synth 8-7071] port 's2mm_prmry_reset_out_n' of module 'design_1_axi_dma_0_0' is unconnected for instance 'dma' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:499]
+WARNING: [Synth 8-7071] port 'mm2s_introut' of module 'design_1_axi_dma_0_0' is unconnected for instance 'dma' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:499]
+WARNING: [Synth 8-7071] port 's2mm_introut' of module 'design_1_axi_dma_0_0' is unconnected for instance 'dma' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:499]
+WARNING: [Synth 8-7071] port 'axi_dma_tstvec' of module 'design_1_axi_dma_0_0' is unconnected for instance 'dma' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:499]
+WARNING: [Synth 8-7023] instance 'dma' of module 'design_1_axi_dma_0_0' has 64 connections declared, but only 59 given [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:499]
+INFO: [Synth 8-6157] synthesizing module 'design_1_processing_system7_0_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_processing_system7_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_processing_system7_0_0' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_processing_system7_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'GPIO_O' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'GPIO_T' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_GP0_AWREADY' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_GP0_BVALID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_GP0_WREADY' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_GP0_BRESP' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_GP0_BID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_GP0_RID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_BID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_ARREADY' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_RLAST' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_RVALID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_RRESP' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_BID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_RID' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_RDATA' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_RCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_WCOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_RACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'S_AXI_HP2_WACOUNT' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'FCLK_CLK1' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'FCLK_CLK2' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7071] port 'FCLK_CLK3' of module 'design_1_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'design_1_processing_system7_0_0' has 240 connections declared, but only 210 given [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:559]
+INFO: [Synth 8-6157] synthesizing module 'design_1_rst_ps7_0_100M_0' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_rst_ps7_0_100M_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_rst_ps7_0_100M_0' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/.Xil/Vivado-332640-Seneca/realtime/design_1_rst_ps7_0_100M_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:770]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:770]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:770]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'design_1_rst_ps7_0_100M_0' is unconnected for instance 'rst_ps7_0_100M' [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:770]
+WARNING: [Synth 8-7023] instance 'rst_ps7_0_100M' of module 'design_1_rst_ps7_0_100M_0' has 10 connections declared, but only 6 given [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:770]
+INFO: [Synth 8-6155] done synthesizing module 'design_1' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/synth/design_1.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_wrapper' (0#1) [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/hdl/design_1_wrapper.v:13]
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_1FI55ZU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_1FI55ZU is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ACLK in module design_1_axi_mem_intercon_1_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARESETN in module design_1_axi_mem_intercon_1_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module s00_couplers_imp_7HNO1D is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module s00_couplers_imp_7HNO1D is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m01_couplers_imp_3HM21E is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m01_couplers_imp_3HM21E is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ACLK in module m00_couplers_imp_1R706YB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M_ARESETN in module m00_couplers_imp_1R706YB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ACLK in module m00_couplers_imp_1R706YB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S_ARESETN in module m00_couplers_imp_1R706YB is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module design_1_axi_mem_intercon_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module design_1_axi_mem_intercon_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module design_1_axi_mem_intercon_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module design_1_axi_mem_intercon_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module design_1_axi_mem_intercon_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module design_1_axi_mem_intercon_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2364.633 ; gain = 580.844 ; free physical = 8681 ; free virtual = 29069
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2364.633 ; gain = 580.844 ; free physical = 8681 ; free virtual = 29069
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2364.633 ; gain = 580.844 ; free physical = 8681 ; free virtual = 29069
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2364.633 ; gain = 0.000 ; free physical = 8681 ; free virtual = 29069
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/design_1_processing_system7_0_0/design_1_processing_system7_0_0_in_context.xdc] for cell 'design_1_i/processing_system7_0'
+Finished Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/design_1_processing_system7_0_0/design_1_processing_system7_0_0_in_context.xdc] for cell 'design_1_i/processing_system7_0'
+Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_axi_dma_0_0/design_1_axi_dma_0_0/design_1_axi_dma_0_0_in_context.xdc] for cell 'design_1_i/dma'
+Finished Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_axi_dma_0_0/design_1_axi_dma_0_0/design_1_axi_dma_0_0_in_context.xdc] for cell 'design_1_i/dma'
+Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_axi_smc_0/design_1_axi_smc_0/design_1_axi_smc_0_in_context.xdc] for cell 'design_1_i/axi_smc'
+Finished Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_axi_smc_0/design_1_axi_smc_0/design_1_axi_smc_0_in_context.xdc] for cell 'design_1_i/axi_smc'
+Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_100M_0/design_1_rst_ps7_0_100M_0/design_1_rst_ps7_0_100M_0_in_context.xdc] for cell 'design_1_i/rst_ps7_0_100M'
+Finished Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_100M_0/design_1_rst_ps7_0_100M_0/design_1_rst_ps7_0_100M_0_in_context.xdc] for cell 'design_1_i/rst_ps7_0_100M'
+Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_xbar_0/design_1_axi_mem_intercon_imp_xbar_0/design_1_axi_mem_intercon_imp_xbar_0_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/xbar'
+Finished Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_xbar_0/design_1_axi_mem_intercon_imp_xbar_0/design_1_axi_mem_intercon_imp_xbar_0_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/xbar'
+Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_pc_0/design_1_axi_mem_intercon_imp_auto_pc_0/design_1_axi_mem_intercon_imp_auto_pc_0_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s00_couplers/auto_pc'
+Finished Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_pc_0/design_1_axi_mem_intercon_imp_auto_pc_0/design_1_axi_mem_intercon_imp_auto_pc_0_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/s00_couplers/auto_pc'
+Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_ds_0/design_1_axi_mem_intercon_imp_auto_ds_0/design_1_axi_mem_intercon_imp_auto_ds_0_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/m01_couplers/auto_ds'
+Finished Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_imp_auto_ds_0/design_1_axi_mem_intercon_imp_auto_ds_0/design_1_axi_mem_intercon_imp_auto_ds_0_in_context.xdc] for cell 'design_1_i/axi_mem_intercon/m01_couplers/auto_ds'
+Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_1_imp_auto_pc_0/design_1_axi_mem_intercon_1_imp_auto_pc_0/design_1_axi_mem_intercon_1_imp_auto_pc_0_in_context.xdc] for cell 'design_1_i/axi_mem_intercon_1/s00_couplers/auto_pc'
+Finished Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_axi_mem_intercon_1_imp_auto_pc_0/design_1_axi_mem_intercon_1_imp_auto_pc_0/design_1_axi_mem_intercon_1_imp_auto_pc_0_in_context.xdc] for cell 'design_1_i/axi_mem_intercon_1/s00_couplers/auto_pc'
+Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_axis_data_fifo_0_0/design_1_axis_data_fifo_0_0/design_1_axis_data_fifo_0_0_in_context.xdc] for cell 'design_1_i/axis_data_fifo_0'
+Finished Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.gen/sources_1/bd/design_1/ip/design_1_axis_data_fifo_0_0/design_1_axis_data_fifo_0_0/design_1_axis_data_fifo_0_0_in_context.xdc] for cell 'design_1_i/axis_data_fifo_0'
+Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2412.285 ; gain = 0.000 ; free physical = 8670 ; free virtual = 29058
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2412.320 ; gain = 0.000 ; free physical = 8670 ; free virtual = 29058
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2412.320 ; gain = 628.531 ; free physical = 8675 ; free virtual = 29063
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2420.289 ; gain = 636.500 ; free physical = 8675 ; free virtual = 29063
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2420.289 ; gain = 636.500 ; free physical = 8675 ; free virtual = 29063
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2420.289 ; gain = 636.500 ; free physical = 8675 ; free virtual = 29064
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port ACLK in module design_1_axi_mem_intercon_1_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ARESETN in module design_1_axi_mem_intercon_1_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module design_1_axi_mem_intercon_1_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module design_1_axi_mem_intercon_1_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ACLK in module design_1_axi_mem_intercon_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M00_ARESETN in module design_1_axi_mem_intercon_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ACLK in module design_1_axi_mem_intercon_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port M01_ARESETN in module design_1_axi_mem_intercon_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ACLK in module design_1_axi_mem_intercon_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port S00_ARESETN in module design_1_axi_mem_intercon_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 2420.289 ; gain = 636.500 ; free physical = 8683 ; free virtual = 29077
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2528.289 ; gain = 744.500 ; free physical = 8614 ; free virtual = 29003
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2529.289 ; gain = 745.500 ; free physical = 8614 ; free virtual = 29003
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2540.312 ; gain = 756.523 ; free physical = 8606 ; free virtual = 28995
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2726.125 ; gain = 942.336 ; free physical = 8433 ; free virtual = 28824
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2726.125 ; gain = 942.336 ; free physical = 8433 ; free virtual = 28824
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2726.125 ; gain = 942.336 ; free physical = 8433 ; free virtual = 28824
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2726.125 ; gain = 942.336 ; free physical = 8433 ; free virtual = 28824
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2726.125 ; gain = 942.336 ; free physical = 8433 ; free virtual = 28824
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2726.125 ; gain = 942.336 ; free physical = 8433 ; free virtual = 28824
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+------------------------------------------+----------+
+|      |BlackBox name                             |Instances |
++------+------------------------------------------+----------+
+|1     |design_1_axi_mem_intercon_imp_xbar_0      |         1|
+|2     |design_1_axi_mem_intercon_imp_auto_ds_0   |         1|
+|3     |design_1_axi_mem_intercon_imp_auto_pc_0   |         1|
+|4     |design_1_axi_mem_intercon_1_imp_auto_pc_0 |         1|
+|5     |design_1_axi_smc_0                        |         1|
+|6     |design_1_axis_data_fifo_0_0               |         1|
+|7     |design_1_axi_dma_0_0                      |         1|
+|8     |design_1_processing_system7_0_0           |         1|
+|9     |design_1_rst_ps7_0_100M_0                 |         1|
++------+------------------------------------------+----------+
+
+Report Cell Usage: 
++------+----------------------------------------+------+
+|      |Cell                                    |Count |
++------+----------------------------------------+------+
+|1     |design_1_axi_dma_0                      |     1|
+|2     |design_1_axi_mem_intercon_1_imp_auto_pc |     1|
+|3     |design_1_axi_mem_intercon_imp_auto_ds   |     1|
+|4     |design_1_axi_mem_intercon_imp_auto_pc   |     1|
+|5     |design_1_axi_mem_intercon_imp_xbar      |     1|
+|6     |design_1_axi_smc                        |     1|
+|7     |design_1_axis_data_fifo_0               |     1|
+|8     |design_1_processing_system7_0           |     1|
+|9     |design_1_rst_ps7_0_100M                 |     1|
++------+----------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2726.125 ; gain = 942.336 ; free physical = 8433 ; free virtual = 28824
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 10 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2726.125 ; gain = 894.648 ; free physical = 8433 ; free virtual = 28824
+Synthesis Optimization Complete : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2726.133 ; gain = 942.336 ; free physical = 8433 ; free virtual = 28824
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2726.133 ; gain = 0.000 ; free physical = 8445 ; free virtual = 28836
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2726.133 ; gain = 0.000 ; free physical = 8509 ; free virtual = 28896
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 2fb7f0f2
+INFO: [Common 17-83] Releasing license: Synthesis
+49 Infos, 93 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:20 ; elapsed = 00:00:19 . Memory (MB): peak = 2726.160 ; gain = 1105.230 ; free physical = 8512 ; free virtual = 28900
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1864.170; main = 1864.170; forked = 282.964
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3414.492; main = 2726.129; forked = 994.199
+INFO: [Common 17-1381] The checkpoint '/home/zilleplus/code/ML/DMA_demo/project_1/project_1.runs/synth_1/design_1_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Aug  8 21:54:50 2026...
